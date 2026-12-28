@@ -37,7 +37,7 @@ By the end of this session, students can:
 ## Materials
 
 - `slides.md` / `slides.html` — the deck, five slides
-- **Demo cue sheet:** [`demo/demo-script.md`](demo/demo-script.md) ([clickable version](https://jgrissom.github.io/dotnet-db-dev/week-08/demo/script.html))
+- **Demo cue sheet:** [`demo/demo-script.md`](demo/demo-script.md) ([clickable version](https://bschultz43.github.io/dotnet-db-dev/week-08/demo/script.html))
 - **The instructor demo repo**, `dotnet-db-coursework`, with **a starters clone you can push to next to it** — §0 sets it up and tests a push
 - ⚠️ **`demo/week-08/` in the starters repo empty or missing** before class — it fills up during the night
 - ⚠️ **Delete `week-08/` from the demo repo if you've rehearsed** — you copy it in fresh, with the room

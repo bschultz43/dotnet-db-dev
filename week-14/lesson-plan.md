@@ -32,7 +32,7 @@ By the end of this session, students can:
 ## Materials
 
 - `slides.md` / `slides.html` — the deck, five slides
-- **Demo cue sheet:** [`demo/demo-script.md`](demo/demo-script.md) ([clickable version](https://jgrissom.github.io/dotnet-db-dev/week-14/demo/script.html)) — type your database name in the **Database** box at the top of the published page once
+- **Demo cue sheet:** [`demo/demo-script.md`](demo/demo-script.md) ([clickable version](https://bschultz43.github.io/dotnet-db-dev/week-14/demo/script.html)) — type your database name in the **Database** box at the top of the published page once
 - **The instructor demo repo**, `dotnet-db-coursework`, with **a starters clone you can push to next to it** — §0 tests a push
 - ⚠️ **Your secret set before class, by the starter's fixed id, off the projector** — §0 has the command
 - ⚠️ **Your desk's database reset to the first night before class** — §0's four commands. It's the only drop of the night, and it's off the projector

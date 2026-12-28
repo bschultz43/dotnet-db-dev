@@ -142,9 +142,9 @@ It prints your name back. If it prints nothing, it didn't take — check for a t
 
 **Then add me as a collaborator** — this is how I read your work, and if you skip it your homework looks identical to no homework at all:
 
-**Settings** → **Collaborators** → **Add people** → `jgrissom` → **Add**.
+**Settings** → **Collaborators** → **Add people** → `bschultz43` → **Add**.
 
-**✓ Check.** Settings → Collaborators lists `jgrissom` as **Pending Invite** or **Collaborator**. Either is fine — pending just means I haven't clicked accept yet.
+**✓ Check.** Settings → Collaborators lists `bschultz43` as **Pending Invite** or **Collaborator**. Either is fine — pending just means I haven't clicked accept yet.
 
 ### Then make the folder that repo will hold
 
@@ -171,7 +171,7 @@ That was *your* repo. This one is **mine**, and it holds exactly one kind of thi
 
 ```bash
 cd ..
-git clone https://github.com/jgrissom/dotnet-db-starters.git
+git clone https://github.com/bschultz43/dotnet-db-starters.git
 cd dotnet-db-coursework
 ```
 
@@ -193,7 +193,7 @@ wherever you keep your work/
 ⚠️ **You never edit anything in the starters clone and you never work inside it.** Copy the week's folder *out* of it and work on the copy. Work inside the clone and next week's `git pull` fights your own edits — and none of it is in your repo, so none of it is graded.
 
 > [!NOTE]
-> **Everything you *read* — labs, homework, notes, slides — lives on the web**, at [github.com/jgrissom/dotnet-db-dev](https://github.com/jgrissom/dotnet-db-dev) and [the slides site](https://jgrissom.github.io/dotnet-db-dev/). There is nothing to clone for those, and they're never out of date in your browser.
+> **Everything you *read* — labs, homework, notes, slides — lives on the web**, at [github.com/bschultz43/dotnet-db-dev](https://github.com/bschultz43/dotnet-db-dev) and [the slides site](https://bschultz43.github.io/dotnet-db-dev/). There is nothing to clone for those, and they're never out of date in your browser.
 
 **✓ Check — two commands, and neither one moves you.** *(`..` means "the folder above me", so both of these look around without going anywhere.)*
 

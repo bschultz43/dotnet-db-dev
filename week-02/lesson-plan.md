@@ -39,7 +39,7 @@ By the end of this session, students can:
 ## Materials
 
 - `slides.md` / `slides.html` — the deck, six slides
-- **Demo cue sheet:** [`demo/demo-script.md`](demo/demo-script.md) ([clickable version](https://jgrissom.github.io/dotnet-db-dev/week-02/demo/script.html))
+- **Demo cue sheet:** [`demo/demo-script.md`](demo/demo-script.md) ([clickable version](https://bschultz43.github.io/dotnet-db-dev/week-02/demo/script.html))
 - ⚠️ **Your `dotnet-db-coursework` where week 1 left it** — `week-01`, a `.gitignore` with four lines, everything pushed. §0 checks it, and says how to put it back after a rehearsal
 - ⚠️ **A starters clone you can push to, next to it.** §0 tests a push
 - **Browser tabs on your repository on GitHub, the lab README and the homework**

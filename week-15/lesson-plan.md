@@ -31,7 +31,7 @@ By the end of this session, students can:
 ## Materials
 
 - `slides.md` / `slides.html` — the deck, seven slides
-- **Demo cue sheet:** [`demo/demo-script.md`](demo/demo-script.md) ([clickable version](https://jgrissom.github.io/dotnet-db-dev/week-15/demo/script.html))
+- **Demo cue sheet:** [`demo/demo-script.md`](demo/demo-script.md) ([clickable version](https://bschultz43.github.io/dotnet-db-dev/week-15/demo/script.html))
 - **The instructor demo repo**, `dotnet-db-coursework` — only as the place the terminal starts. Nothing is copied into it tonight
 - **Signed in to GitHub in the projected browser**
 - **A browser tab on the lab README** (`week-15/lab/README.md` on GitHub)

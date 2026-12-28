@@ -47,7 +47,7 @@ Tonight the desk stops crashing. You work on the **callers**, live, and the stud
 >
 > The student side of a rehearsal needs nothing; that folder is only yours.
 
-- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://jgrissom.github.io/dotnet-db-dev/week-13/demo/script.html) and confirm the top line says *the same station they work on*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
+- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://bschultz43.github.io/dotnet-db-dev/week-13/demo/script.html) and confirm the top line says *the same station they work on*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
 - [ ] 💡 **Type your database name in the Database box at the top of the published page.** Every mention of it on the page changes, including what the Copy buttons hand you. It is saved on this device
 - [ ] ⚠️ **Check your secret before class, off the projector.** Week 13's starter uses the same fixed `UserSecretsId` as weeks 11 and 12. In a terminal tab nobody can see, ask the store what it holds. The password prints as `****`, and the server and login do not:
 

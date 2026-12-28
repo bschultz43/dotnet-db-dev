@@ -8,10 +8,10 @@ Students have fixed bugs all semester by running the program and looking at the 
 |------|----------|------------|
 | Prep | 🗓️&nbsp;[lesson-⁠plan.md](lesson-plan.md) | Timed 3h45 agenda + instructor notes |
 | Prep&nbsp;/⁠&nbsp;in-⁠class&nbsp;script | 📖&nbsp;[lecture-⁠notes.md](lecture-notes.md) | Full lecture content, the xUnit syntax, **troubleshooting appendix** |
-| Projected&nbsp;in&nbsp;class | 🎞️&nbsp;[slides.md](slides.md) | The deck (GFM, one slide per `##`) — [**present it live**](https://jgrissom.github.io/dotnet-db-dev/week-07/) (arrow keys, `F` for fullscreen) |
-| In&nbsp;class,&nbsp;live-⁠coding | 🎨&nbsp;[demo/⁠](demo/) | *How do you know it's right?* — a ticket drawing with two bugs, fixed live in short segments, each followed by the lab task it practices; [clickable cue sheet](https://jgrissom.github.io/dotnet-db-dev/week-07/demo/script.html) |
+| Projected&nbsp;in&nbsp;class | 🎞️&nbsp;[slides.md](slides.md) | The deck (GFM, one slide per `##`) — [**present it live**](https://bschultz43.github.io/dotnet-db-dev/week-07/) (arrow keys, `F` for fullscreen) |
+| In&nbsp;class,&nbsp;live-⁠coding | 🎨&nbsp;[demo/⁠](demo/) | *How do you know it's right?* — a ticket drawing with two bugs, fixed live in short segments, each followed by the lab task it practices; [clickable cue sheet](https://bschultz43.github.io/dotnet-db-dev/week-07/demo/script.html) |
 | In&nbsp;class,&nbsp;between&nbsp;demo&nbsp;segments | 🧪&nbsp;[lab/⁠](lab/) | *The update* — 5 checks, 1/5 green out of the box, four bugs to fix, and a `Lab.Tests` project that is the student's own (answer key in the private repo) |
-| With&nbsp;the&nbsp;homework | ✅&nbsp;[starters&nbsp;repo⁠](https://github.com/jgrissom/dotnet-db-starters) | The lab folder, and **`project/week-07/Project.Checks`** — the checks the grader runs against your own project, byte-for-byte |
+| With&nbsp;the&nbsp;homework | ✅&nbsp;[starters&nbsp;repo⁠](https://github.com/bschultz43/dotnet-db-starters) | The lab folder, and **`project/week-07/Project.Checks`** — the checks the grader runs against your own project, byte-for-byte |
 | Assigned&nbsp;at&nbsp;wrap-⁠up | 📤&nbsp;[homework.md](homework.md) | A test project of their own, four tests, and a fix for the bug that the last one finds (20 pts) |
 
 ## What students walk out with

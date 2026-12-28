@@ -8,8 +8,8 @@ Team git, on a plain text file. **There is no C# this week, nothing is graded, a
 |------|----------|------------|
 | Prep | 🗓️&nbsp;[lesson-⁠plan.md](lesson-plan.md) | Timed 3h45 agenda + instructor notes |
 | Prep&nbsp;/⁠&nbsp;in-⁠class&nbsp;script | 📖&nbsp;[lecture-⁠notes.md](lecture-notes.md) | Further reading: which changes git can put together, why lines next to each other conflict, reading the markers, finishing by hand, pull is fetch then merge, a pull request that conflicts, reviewing your own, forks, **troubleshooting appendix** |
-| Projected&nbsp;in&nbsp;class | 🎞️&nbsp;[slides.md](slides.md) | The deck (GFM, one slide per `##`) — [**present it live**](https://jgrissom.github.io/dotnet-db-dev/week-15/) (arrow keys, `F` for fullscreen) |
-| In&nbsp;class,&nbsp;live-⁠coding | 🎨&nbsp;[demo/⁠](demo/) | *The running order* — one file, two people, in seven short segments; [clickable cue sheet](https://jgrissom.github.io/dotnet-db-dev/week-15/demo/script.html) |
+| Projected&nbsp;in&nbsp;class | 🎞️&nbsp;[slides.md](slides.md) | The deck (GFM, one slide per `##`) — [**present it live**](https://bschultz43.github.io/dotnet-db-dev/week-15/) (arrow keys, `F` for fullscreen) |
+| In&nbsp;class,&nbsp;live-⁠coding | 🎨&nbsp;[demo/⁠](demo/) | *The running order* — one file, two people, in seven short segments; [clickable cue sheet](https://bschultz43.github.io/dotnet-db-dev/week-15/demo/script.html) |
 | In&nbsp;class,&nbsp;between&nbsp;demo&nbsp;segments | 🧪&nbsp;[lab/⁠](lab/) | *The running order* — four tasks in a practice repo of your own, and practice for week 16. **Works alone, start to finish.** Not graded |
 
 ## What students walk out with

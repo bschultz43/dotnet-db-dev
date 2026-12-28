@@ -42,7 +42,7 @@ By the end of this session, students can:
 ## Materials
 
 - `slides.md` / `slides.html` — the deck, seven slides
-- **Demo cue sheet:** [`demo/demo-script.md`](demo/demo-script.md) ([clickable version](https://jgrissom.github.io/dotnet-db-dev/week-01/demo/script.html))
+- **Demo cue sheet:** [`demo/demo-script.md`](demo/demo-script.md) ([clickable version](https://bschultz43.github.io/dotnet-db-dev/week-01/demo/script.html))
 - [`setup-guide.md`](setup-guide.md) — students work through it themselves in §2
 - **An empty `dotnet-db-coursework` folder open in VS Code**, with **a starters clone you can push to next to it** — §0 sets it up and tests a push
 - ⚠️ **No `dotnet-db-coursework` repository on your GitHub account yet** — §6 makes it in front of the room

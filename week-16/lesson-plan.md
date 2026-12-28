@@ -15,7 +15,7 @@
 
 ## Materials
 
-- **Demo cue sheet:** [`demo/demo-script.md`](demo/demo-script.md) ([clickable version](https://jgrissom.github.io/dotnet-db-dev/week-16/demo/script.html))
+- **Demo cue sheet:** [`demo/demo-script.md`](demo/demo-script.md) ([clickable version](https://bschultz43.github.io/dotnet-db-dev/week-16/demo/script.html))
 - **The grading sheet**, below, printed
 - **A cable or adapter** that connects a laptop to the projector
 - **A timer**, on your phone or the laptop you aren't presenting from

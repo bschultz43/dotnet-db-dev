@@ -22,7 +22,7 @@ dotnet-db-coursework/      ← open in VS Code. Where week 1 left it: week-01, a
 dotnet-db-starters/        ← a clone you can push to, next to it
 ```
 
-- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://jgrissom.github.io/dotnet-db-dev/week-02/demo/script.html) and confirm the top line says *the same station they work on*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
+- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://bschultz43.github.io/dotnet-db-dev/week-02/demo/script.html) and confirm the top line says *the same station they work on*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
 - [ ] ⚠️ **Your week 1 repository, clean, and on GitHub.** From the VS Code terminal of your `dotnet-db-coursework`:
 
   ```bash

@@ -19,7 +19,7 @@ dotnet-db-coursework/      ← open in VS Code. Where week 6 left it: week-01 to
 dotnet-db-starters/        ← a clone you can push to, next to it
 ```
 
-- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://jgrissom.github.io/dotnet-db-dev/week-07/demo/script.html) and confirm the first line under the title says *KDXR 88.1*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
+- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://bschultz43.github.io/dotnet-db-dev/week-07/demo/script.html) and confirm the first line under the title says *KDXR 88.1*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
 - [ ] ⚠️ **Your own repository, clean, and on GitHub.** From the VS Code terminal of your `dotnet-db-coursework`:
 
   ```bash

@@ -9,10 +9,10 @@ Setup night — but for a room that already took a C# course, setup is a *verifi
 | Prep | 🗓️&nbsp;[lesson-⁠plan.md](lesson-plan.md) | Timed 3h45 agenda + instructor notes |
 | In&nbsp;class,&nbsp;setup&nbsp;segment | 🧭&nbsp;[setup-⁠guide.md](setup-guide.md) | Self-serve: 4 ✓-checks first, full install path for whatever failed |
 | Prep&nbsp;/⁠&nbsp;in-⁠class&nbsp;script | 📖&nbsp;[lecture-⁠notes.md](lecture-notes.md) | Full lecture content, what the recap adds, **troubleshooting appendix** |
-| Projected&nbsp;in&nbsp;class | 🎞️&nbsp;[slides.md](slides.md) | The deck (GFM, one slide per `##`) — [**present it live**](https://jgrissom.github.io/dotnet-db-dev/week-01/) (arrow keys, `F` for fullscreen) |
-| In&nbsp;class,&nbsp;live-⁠coding | 🎨&nbsp;[demo/⁠](demo/) | *KDXR signs on* — the instructor adds to the lab's own desk in short segments, each followed by the lab task it practices; [clickable cue sheet](https://jgrissom.github.io/dotnet-db-dev/week-01/demo/script.html) |
+| Projected&nbsp;in&nbsp;class | 🎞️&nbsp;[slides.md](slides.md) | The deck (GFM, one slide per `##`) — [**present it live**](https://bschultz43.github.io/dotnet-db-dev/week-01/) (arrow keys, `F` for fullscreen) |
+| In&nbsp;class,&nbsp;live-⁠coding | 🎨&nbsp;[demo/⁠](demo/) | *KDXR signs on* — the instructor adds to the lab's own desk in short segments, each followed by the lab task it practices; [clickable cue sheet](https://bschultz43.github.io/dotnet-db-dev/week-01/demo/script.html) |
 | In&nbsp;class,&nbsp;between&nbsp;demo&nbsp;segments | 🧪&nbsp;[lab/⁠](lab/) | *KDXR signs on* — 5 `dotnet test` checks; 1/5 green out of the box (answer key in the private repo) |
-| With&nbsp;the&nbsp;homework | ✅&nbsp;[starters&nbsp;repo⁠](https://github.com/jgrissom/dotnet-db-starters) | The **one folder students copy in** — lab, homework skeleton, and both checks projects, **byte-for-byte the ones the grader runs** |
+| With&nbsp;the&nbsp;homework | ✅&nbsp;[starters&nbsp;repo⁠](https://github.com/bschultz43/dotnet-db-starters) | The **one folder students copy in** — lab, homework skeleton, and both checks projects, **byte-for-byte the ones the grader runs** |
 | Assigned&nbsp;at&nbsp;wrap-⁠up | 📤&nbsp;[homework.md](homework.md) | Their own invented radio station + first push to a private repo (20 pts) |
 
 ## What students walk out with

@@ -47,11 +47,11 @@ Tonight the desk's night survives the program that keeps it. From this week on, 
 >
 > The student side of a rehearsal needs nothing; that folder is only yours.
 
-- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://jgrissom.github.io/dotnet-db-dev/week-08/demo/script.html) and confirm the top line says *the same station they work on*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
+- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://bschultz43.github.io/dotnet-db-dev/week-08/demo/script.html) and confirm the top line says *the same station they work on*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
 - [ ] ⚠️ **A starters clone you can PUSH to, next to your demo repo.** Tonight you push three files to it. Open `dotnet-db-coursework` in VS Code and use its terminal, which stands at the top of the demo repo. Once per machine:
 
   ```bash
-  git clone https://github.com/jgrissom/dotnet-db-starters.git ../dotnet-db-starters
+  git clone https://github.com/bschultz43/dotnet-db-starters.git ../dotnet-db-starters
   ```
 
   The `../` puts the clone **next to** the demo repo, not inside it. `already exists` means this machine already has one there — skip to the push test. Then prove you can push from it before anybody is watching, from the same terminal:

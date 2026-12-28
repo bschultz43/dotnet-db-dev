@@ -29,7 +29,7 @@ Then the terminal: **`` Ctrl+` ``**. It opens standing at the top of your repo, 
 > [!NOTE]
 > **No `week-01` folder inside it?** Then the lab's Task 1 didn't happen — [do that first](lab/README.md#task-1-in-full); it's one copy out of `dotnet-db-starters` and it brings the whole week in. The homework builds on what it puts there.
 
-⚠️ **The repo has to already exist on GitHub, and `git push` will not create it for you.** If you skipped it during setup: [`setup-guide.md` §5](setup-guide.md#5-github-an-account-your-coursework-repo-and-the-course-repo) — `dotnet-db-coursework`, **Private**, **no** README, then add `jgrissom` as a collaborator. That last part is 3 of tonight's points.
+⚠️ **The repo has to already exist on GitHub, and `git push` will not create it for you.** If you skipped it during setup: [`setup-guide.md` §5](setup-guide.md#5-github-an-account-your-coursework-repo-and-the-course-repo) — `dotnet-db-coursework`, **Private**, **no** README, then add `bschultz43` as a collaborator. That last part is 3 of tonight's points.
 
 **1. Make it a repo**, from your terminal at the top:
 
@@ -356,7 +356,7 @@ git push
 **Three or more commits touching `week-01/Homework/`, and they should mean something.** ⚠️ **Only commits that change your homework project count** — lab commits don't, so this measures the work being graded. If you followed the parts in order you already have them — `station class`, `countdown working`, `the station signs on` tells a story; `a`, `b`, `asdf` doesn't. I read these.
 
 > [!IMPORTANT]
-> **Check that `jgrissom` is on your repo's collaborator list** (Settings → Collaborators). It's worth 3 points, it's how I read your work at all, and a private repo I can't open is indistinguishable from an empty one.
+> **Check that `bschultz43` is on your repo's collaborator list** (Settings → Collaborators). It's worth 3 points, it's how I read your work at all, and a private repo I can't open is indistinguishable from an empty one.
 
 > [!NOTE]
 > **Last look at GitHub: no `bin/`, no `obj/`, anywhere.** Just your source, your `.csproj` files, and the `.gitignore` doing its quiet work. If machinery *did* sneak in — you ran `git add` before writing the four lines — week 2's first segment teaches the three-command repair, or ask me in class.

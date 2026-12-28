@@ -19,7 +19,7 @@ Tonight there is no C#. The running order is a plain text file, one song per lin
 >
 > - **Delete your rehearsal `running-order` repo on GitHub:** its page → **Settings** → at the bottom, **Delete this repository**. Then delete the `running-order` folder beside your demo repo
 
-- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://jgrissom.github.io/dotnet-db-dev/week-15/demo/script.html) and confirm the top line says *one file, two people*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
+- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://bschultz43.github.io/dotnet-db-dev/week-15/demo/script.html) and confirm the top line says *one file, two people*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
 - [ ] ⚠️ **No `running-order` repo on your GitHub, and no `running-order` folder beside your demo repo.** You make both with the room in Lab A
 - [ ] **Signed in to GitHub in the browser you project**, so making a repo and editing a file on GitHub needs no sign-in in front of the room
 - [ ] **VS Code open on the demo repo's top** — `dotnet-db-coursework`

@@ -49,7 +49,7 @@ Tonight the desk learns to take a row out of its database. You take a **caller**
 >
 > The student side of a rehearsal needs nothing; that folder is only yours.
 
-- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://jgrissom.github.io/dotnet-db-dev/week-11/demo/script.html) and confirm the top line says *the same station they work on*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
+- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://bschultz43.github.io/dotnet-db-dev/week-11/demo/script.html) and confirm the top line says *the same station they work on*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
 - [ ] 💡 **Type your database name in the Database box at the top of the published page.** Every mention of it on the page changes, including what the Copy buttons hand you. It is saved on this device
 - [ ] ⚠️ **Set this week's secret now, before class, off the projector.** This week's starter ships with a fixed `UserSecretsId`, so you can set it by that id before the folder even exists. Prepare the whole command with your real connection string, run it in a terminal tab nobody can see, and close the tab:
 

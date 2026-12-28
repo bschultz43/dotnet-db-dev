@@ -53,7 +53,7 @@ Tonight the desk moves its night out of two files and into a database on the col
 >
 > The student side of a rehearsal needs nothing; that folder is only yours.
 
-- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://jgrissom.github.io/dotnet-db-dev/week-10/demo/script.html) and confirm the top line says *the same station they work on*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
+- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://bschultz43.github.io/dotnet-db-dev/week-10/demo/script.html) and confirm the top line says *the same station they work on*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
 - [ ] 💡 **Type your database name in the Database box at the top of the published page.** Every mention of it on the page changes, including what the Copy buttons hand you. It is saved on this device
 - [ ] ⚠️ **Your whole `set` command ready to paste, on your own screen and not the projector** — not just the connection string, so nothing gets edited at the prompt. You run it at the start of Lab B:
 
@@ -80,7 +80,7 @@ Tonight the desk moves its night out of two files and into a database on the col
   git -C ../dotnet-db-starters push
   ```
 
-  `Everything up-to-date` is the answer you want. A sign-in prompt now is a sign-in prompt you won't get in front of the room. *No clone there yet?* `git clone https://github.com/jgrissom/dotnet-db-starters.git ../dotnet-db-starters`, then the two lines above
+  `Everything up-to-date` is the answer you want. A sign-in prompt now is a sign-in prompt you won't get in front of the room. *No clone there yet?* `git clone https://github.com/bschultz43/dotnet-db-starters.git ../dotnet-db-starters`, then the two lines above
 - [ ] ⚠️ **`demo/week-10/` in the starters repo must be empty or missing.** It fills up tonight. If it already has files in it from rehearsing:
 
   ```bash

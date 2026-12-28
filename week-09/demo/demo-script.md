@@ -47,7 +47,7 @@ Tonight the desk learns to answer questions. You work on the **switchboard** and
 >
 > The student side of a rehearsal needs nothing; that folder is only yours.
 
-- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://jgrissom.github.io/dotnet-db-dev/week-09/demo/script.html) and confirm the top line says *the same station they work on*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
+- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://bschultz43.github.io/dotnet-db-dev/week-09/demo/script.html) and confirm the top line says *the same station they work on*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
 - [ ] ⚠️ **A starters clone you can PUSH to, next to your demo repo.** Tonight you push to it five times. From the terminal of `dotnet-db-coursework`:
 
   ```bash
@@ -58,7 +58,7 @@ Tonight the desk learns to answer questions. You work on the **switchboard** and
   git -C ../dotnet-db-starters push
   ```
 
-  `Everything up-to-date` is the answer you want. A sign-in prompt now is a sign-in prompt you won't get in front of the room. *No clone there yet?* `git clone https://github.com/jgrissom/dotnet-db-starters.git ../dotnet-db-starters`, then the two lines above
+  `Everything up-to-date` is the answer you want. A sign-in prompt now is a sign-in prompt you won't get in front of the room. *No clone there yet?* `git clone https://github.com/bschultz43/dotnet-db-starters.git ../dotnet-db-starters`, then the two lines above
 - [ ] ⚠️ **`demo/week-09/` in the starters repo must be empty or missing.** It fills up tonight. If it already has files in it from rehearsing:
 
   ```bash

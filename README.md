@@ -58,13 +58,13 @@ Your semester project isn't the station. You pick the topic, and it's yours.
 
 **Tap/click a week folder** (or the link in the course map above) — each one opens to its own index page with the documents in the order you use them.
 
-**Students: you read this repo in your browser — there is nothing here to clone.** The code you copy each week lives in **[dotnet-db-starters](https://github.com/jgrissom/dotnet-db-starters)**, which holds nothing but week folders. **Each week is one copy:** `git pull` it, copy the `week-NN` folder into your own coursework repo, and work on the copy — never inside the clone. That one folder is the whole week: the lab, the homework's starting point, and both checks projects. Slides are also hosted at **https://jgrissom.github.io/dotnet-db-dev/**.
+**Students: you read this repo in your browser — there is nothing here to clone.** The code you copy each week lives in **[dotnet-db-starters](https://github.com/bschultz43/dotnet-db-starters)**, which holds nothing but week folders. **Each week is one copy:** `git pull` it, copy the `week-NN` folder into your own coursework repo, and work on the copy — never inside the clone. That one folder is the whole week: the lab, the homework's starting point, and both checks projects. Slides are also hosted at **https://bschultz43.github.io/dotnet-db-dev/**.
 
 **Instructors** — the weekly rhythm:
 
 1. **Prep (before class):** read `lesson-plan.md` for the timed agenda, then skim `lecture-notes.md` — the expanded, speakable version of the slides, with asides and a troubleshooting appendix.
 2. **In class:** present the slides — `slides.md` in VS Code with the **Marp for VS Code** extension, the exported `slides.html` in any browser (`F` for fullscreen, arrow keys — works offline), or the hosted Pages site. Keep the demo cue sheet on a laptop or tablet.
-3. **After class:** `homework.md` is the assignment. Lab answer keys, graders and comprehension questions live in the private [dotnet-db-dev-answer-keys](https://github.com/jgrissom/dotnet-db-dev-answer-keys) repo — never in this one.
+3. **After class:** `homework.md` is the assignment. Lab answer keys, graders and comprehension questions live in the private [dotnet-db-dev-answer-keys](https://github.com/bschultz43/dotnet-db-dev-answer-keys) repo — never in this one.
 4. **Short semester?** Week 15 is the designated flex week — drop it in a 15-week run and week 16's presentations become week 15. Nothing later depends on it, nothing graded lives in it, and no promise made in an earlier week is collected in it.
 
 ## Weekly Package
@@ -76,8 +76,8 @@ Each `week-NN/` folder contains:
 - `slides.md` — slide deck in GitHub-flavored markdown, one slide per `##` section, Marp-enabled *(projected)*
 - `slides.html` — standalone exported deck. Regenerated **automatically** by the `Export and publish slide decks` workflow whenever a `slides.md` is pushed
 - `lecture-notes.md` — full lecture content with code examples; the at-home reference *(student-facing)*
-- `demo/demo-script.md` — the instructor's cue sheet for the live demo, also published as a [clickable checklist](https://jgrissom.github.io/dotnet-db-dev/)
-- **the week's starter** — not in this repo: it ships as `week-NN/` in **[dotnet-db-starters](https://github.com/jgrissom/dotnet-db-starters)**, holding the lab, the homework's starting point, and both read-only `*.Checks` projects
+- `demo/demo-script.md` — the instructor's cue sheet for the live demo, also published as a [clickable checklist](https://bschultz43.github.io/dotnet-db-dev/)
+- **the week's starter** — not in this repo: it ships as `week-NN/` in **[dotnet-db-starters](https://github.com/bschultz43/dotnet-db-starters)**, holding the lab, the homework's starting point, and both read-only `*.Checks` projects
 - `lab/` — the in-class lab's `README.md` instructions
 - `homework.md` — assignment due before the next session *(student-facing)*
 - `points.json` — what each homework check is worth. The grader reads this exact file

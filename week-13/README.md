@@ -8,10 +8,10 @@ Every crash in this course has been a surprise, and this week they happen on pur
 |------|----------|------------|
 | Prep | 🗓️&nbsp;[lesson-⁠plan.md](lesson-plan.md) | Timed 3h45 agenda + instructor notes |
 | Prep&nbsp;/⁠&nbsp;in-⁠class&nbsp;script | 📖&nbsp;[lecture-⁠notes.md](lecture-notes.md) | Further reading: the four answers, `try` and `catch`, `throw`, why not save in `finally`, every crash so far, **troubleshooting appendix** |
-| Projected&nbsp;in&nbsp;class | 🎞️&nbsp;[slides.md](slides.md) | The deck (GFM, one slide per `##`) — [**present it live**](https://jgrissom.github.io/dotnet-db-dev/week-13/) (arrow keys, `F` for fullscreen) |
-| In&nbsp;class,&nbsp;live-⁠coding | 🎨&nbsp;[demo/⁠](demo/) | *Four answers* — the switchboard stops crashing in six short segments, each followed by the lab task it practices; [clickable cue sheet](https://jgrissom.github.io/dotnet-db-dev/week-13/demo/script.html) |
+| Projected&nbsp;in&nbsp;class | 🎞️&nbsp;[slides.md](slides.md) | The deck (GFM, one slide per `##`) — [**present it live**](https://bschultz43.github.io/dotnet-db-dev/week-13/) (arrow keys, `F` for fullscreen) |
+| In&nbsp;class,&nbsp;live-⁠coding | 🎨&nbsp;[demo/⁠](demo/) | *Four answers* — the switchboard stops crashing in six short segments, each followed by the lab task it practices; [clickable cue sheet](https://bschultz43.github.io/dotnet-db-dev/week-13/demo/script.html) |
 | In&nbsp;class,&nbsp;between&nbsp;demo&nbsp;segments | 🧪&nbsp;[lab/⁠](lab/) | *The delivery* — 5 checks, 1/5 out of the box, and a desk you can't crash with a bad file (answer key in the private repo) |
-| With&nbsp;the&nbsp;homework | ✅&nbsp;[starters&nbsp;repo⁠](https://github.com/jgrissom/dotnet-db-starters) | The lab folder, and **`project/week-13/Project.Checks`** — the checks the grader runs against your own project, byte-for-byte |
+| With&nbsp;the&nbsp;homework | ✅&nbsp;[starters&nbsp;repo⁠](https://github.com/bschultz43/dotnet-db-starters) | The lab folder, and **`project/week-13/Project.Checks`** — the checks the grader runs against your own project, byte-for-byte |
 | Assigned&nbsp;at&nbsp;wrap-⁠up | 📤&nbsp;[homework.md](homework.md) | The lab again, on your own registry: it reads a file of names, asks again, refuses a bad file, and stops in a sentence (20 pts). The last homework of the semester |
 
 ## What students walk out with

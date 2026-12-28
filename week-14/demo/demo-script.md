@@ -47,7 +47,7 @@ Tonight the tables get new columns, and nothing that's already in them is lost. 
 >
 > **Then run the database reset below again.** A rehearsal leaves your database with the new columns in it.
 
-- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://jgrissom.github.io/dotnet-db-dev/week-14/demo/script.html) and confirm the top line says *two new columns, and every row kept*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
+- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://bschultz43.github.io/dotnet-db-dev/week-14/demo/script.html) and confirm the top line says *two new columns, and every row kept*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**; you lose checkboxes and Copy buttons, nothing else
 - [ ] 💡 **Type your database name in the Database box at the top of the published page.** Every mention of it on the page changes, including what the Copy buttons hand you. It is saved on this device
 - [ ] ⚠️ **Check your secret before class, off the projector.** Week 14's starter uses the same fixed `UserSecretsId` as weeks 11 to 13. In a terminal tab nobody can see, ask the store what it holds. The password prints as `****`, and the server and login do not:
 

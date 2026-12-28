@@ -12,7 +12,7 @@ Tonight there is nothing to type. Each student presents the project they started
 
 ## 0 · Before class
 
-- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://jgrissom.github.io/dotnet-db-dev/week-16/demo/script.html) and confirm the top line says *the last night*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**
+- [ ] **Check the published sheet is current.** Open [the hosted cue sheet](https://bschultz43.github.io/dotnet-db-dev/week-16/demo/script.html) and confirm the top line says *the last night*. If it doesn't, the Pages deploy is behind — **the markdown is the truth**
 - [ ] ⚠️ **The grading sheet, printed** — the lesson plan has it, one row per student
 - [ ] ⚠️ **A laptop connects to the projector**, with the cable or adapter the room has. Try one before anyone arrives
 - [ ] ⚠️ **The `Final Presentation` rubric is set up in Canvas**: four criteria of 10

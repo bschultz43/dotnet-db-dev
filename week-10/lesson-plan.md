@@ -40,7 +40,7 @@ By the end of this session, students can:
 ## Materials
 
 - `slides.md` / `slides.html` — the deck, five slides
-- **Demo cue sheet:** [`demo/demo-script.md`](demo/demo-script.md) ([clickable version](https://jgrissom.github.io/dotnet-db-dev/week-10/demo/script.html)) — type your database name in the **Database** box at the top of the published page once
+- **Demo cue sheet:** [`demo/demo-script.md`](demo/demo-script.md) ([clickable version](https://bschultz43.github.io/dotnet-db-dev/week-10/demo/script.html)) — type your database name in the **Database** box at the top of the published page once
 - **The instructor demo repo**, `dotnet-db-coursework`, with **a starters clone you can push to next to it** — §0 tests a push
 - ⚠️ **Your real connection string ready to paste** — you set it at the start of Lab B, on your own screen, while the projector shows the lab README
 - ⚠️ **No `DB_KDXR_156101411_JSG` on the server.** §3 makes it in front of the room; drop it if you've rehearsed

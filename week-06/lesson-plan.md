@@ -54,7 +54,7 @@ By the end of this session, students can:
 ## Materials
 
 - `slides.md` / `slides.html` — the deck, six slides
-- **Demo cue sheet:** [`demo/demo-script.md`](demo/demo-script.md) ([clickable version](https://jgrissom.github.io/dotnet-db-dev/week-06/demo/script.html))
+- **Demo cue sheet:** [`demo/demo-script.md`](demo/demo-script.md) ([clickable version](https://bschultz43.github.io/dotnet-db-dev/week-06/demo/script.html))
 - ⚠️ **Your `dotnet-db-coursework` where week 5 left it** — `week-01` to `week-05`, everything pushed. §0 checks it, and says how to put it back after a rehearsal
 - ⚠️ **A starters clone you can push to, next to it**, with nothing in `demo/week-06/`. §0 tests a push
 - **A browser tab on the lab README** (`week-06/lab/README.md` on GitHub) — it is the projector screen for Lab A–E
